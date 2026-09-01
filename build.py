@@ -416,6 +416,11 @@ def credentials(profile: dict) -> str:
 """
 
 
+def link_attrs(url: str) -> str:
+    """New tab for offsite links only; internal cross-links navigate in place."""
+    return ' target="_blank" rel="noopener"' if url.startswith(("http://", "https://")) else ""
+
+
 def writing(items: list) -> str:
     rows = "".join(
         f"""<article class="writ">
@@ -429,8 +434,8 @@ def writing(items: list) -> str:
             </h3>
             <p class="writ__desc">{e(w['description'])}</p>
             <p class="writ__links">
-              <a href="{e(w['url'])}" target="_blank" rel="noopener">{arrow('ext')} {e(w.get('linkLabel', 'Read on LinkedIn'))}</a>
-              {f'<a class="is-secondary" href="{e(w["source"]["url"])}" target="_blank" rel="noopener">{arrow("ext")} {e(w["source"]["label"])}</a>' if w.get('source') else ''}
+              <a href="{e(w['url'])}"{link_attrs(w['url'])}>{arrow('ext')} {e(w.get('linkLabel', 'Read on LinkedIn'))}</a>
+              {f'<a class="is-secondary" href="{e(w["source"]["url"])}"{link_attrs(w["source"]["url"])}>{arrow("ext")} {e(w["source"]["label"])}</a>' if w.get('source') else ''}
             </p>
           </div>
         </article>"""

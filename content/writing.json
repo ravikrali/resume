@@ -1,5 +1,18 @@
 [
   {
+    "kind": "Article",
+    "date": "Aug 2026",
+    "dateFull": "August 2026",
+    "title": "Agentic AI Governance: Standards and Guardrails",
+    "description": "Moves AI safety from model behavior to system architecture, on the argument that prompt-based instructions cannot prevent an action and only code-level enforcement can. Sets out six principles: agent registration with owner and expiry, pre-action evidence logging to append-only stores, short-lived audience-bound credentials, code-based hard limits on tools and egress, risk-tiered governance, and kill switches that get tested. Includes a four-tier autonomy model for agents, a four-class model for actions, and 15 enforceable controls mapped to ISO 42001, NIST, the EU AI Act, IMDA, and OWASP.",
+    "url": "https://ravikrali.github.io/Agentic-AI-Governance/",
+    "linkLabel": "Read the guidance",
+    "source": {
+      "label": "Related perspective",
+      "url": "perspectives/agentic-ai.html"
+    }
+  },
+  {
     "kind": "Dashboard",
     "date": "Aug 2026",
     "dateFull": "August 2026",
