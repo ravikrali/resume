@@ -244,10 +244,8 @@ def roadmap(items: list) -> str:
             metric = o.get("metric")
             unit = o.get("unit", "")
             cls = "rm__outcome" if metric else "rm__outcome rm__outcome--plain"
-            fig = (
-                f'{e(metric)}{f"<span class=\"u\">{e(unit)}</span>" if unit else ""}'
-                if metric else ""
-            )
+            unit_html = f'<span class="u">{e(unit)}</span>' if unit else ""
+            fig = f'{e(metric)}{unit_html}' if metric else ""
             outcomes.append(
                 f'<li class="{cls}">'
                 f'<span class="rm__metric">{fig}</span>'
@@ -336,7 +334,7 @@ def skills(data: dict) -> str:
   <div class="shell">
     <div class="band-head rise">
       <p class="eyebrow">Capability</p>
-      <h2 class="display">Technical expertise and leadership experience</h2>
+      <h2 class="display">Leadership experience and technical expertise</h2>
       <p class="lede">Senior roles in this field require someone who can discuss architecture in detail with
       engineers and investment priorities with executives. That is the work I have done for the last decade.</p>
     </div>
@@ -352,7 +350,7 @@ def pov_teaser(povs: list) -> str:
   <div class="shell">
     <div class="band-head rise">
       <p class="eyebrow">Points of view</p>
-      <h2 class="display">My perspective on twelve common enterprise AI and data leadership challenges</h2>
+      <h2 class="display">My perspective on thirteen common enterprise AI and data leadership challenges</h2>
       <p class="lede">Postings for an Enterprise AI Architect, a Director of AI &amp; Data Management, or an
       Enterprise Data Architect tend to ask for the same capabilities. These short articles explain the principles
       I use when making architecture and leadership decisions.</p>
@@ -502,6 +500,11 @@ def pov_page(p: dict, prev: dict | None, nxt: dict | None, profile: dict) -> str
             f'<span class="t">{e(item["title"])}</span></a>'
         )
 
+    diagram = ""
+    if p.get("diagram"):
+        dg = p["diagram"]
+        cap = f'<figcaption>{e(dg["caption"])}</figcaption>' if dg.get("caption") else ""
+        diagram = f'<figure class="povdiagram"><img src="{e(dg["src"])}" alt="{e(dg["alt"])}" loading="lazy">{cap}</figure>'
     canonical = f"{SITE_URL}/perspectives/{p['slug']}.html"
     return (
         head(
@@ -532,6 +535,8 @@ def pov_page(p: dict, prev: dict | None, nxt: dict | None, profile: dict) -> str
   </div>
 
   <p class="position">{e(p['position'])}</p>
+
+  {diagram}
 
   <div class="prose">{sections}</div>
 
@@ -575,10 +580,10 @@ def pov_index(povs: list, profile: dict) -> str:
   <div class="shell">
     <p class="eyebrow">Points of view</p>
     <h1>Some points of view on frequently asked questions</h1>
-    <p class="povhero__stand">Twelve short pieces on the requirements that recur in Enterprise AI Architect,
+    <p class="povhero__stand">Thirteen short pieces on the requirements that recur in Enterprise AI Architect,
     Director of AI &amp; Data Management, and Enterprise Data Architect postings. Each one takes about three
     minutes to read and sets out the principles I apply.</p>
-    <div class="povmeta"><span>12 pieces</span><span>~3 min each</span><span>Updated {date.today().strftime('%B %Y')}</span></div>
+    <div class="povmeta"><span>13 pieces</span><span>~3 min each</span><span>Updated {date.today().strftime('%B %Y')}</span></div>
   </div>
 </section>
 <section class="shell" style="padding-bottom:clamp(4rem,8vw,7rem)">

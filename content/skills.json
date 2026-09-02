@@ -1,58 +1,154 @@
 {
   "pillars": [
     {
-      "id": "technical",
-      "kicker": "Pillar 01",
-      "title": "Technical expertise",
-      "lede": "I remain directly involved in designing reference architectures, canonical models, graph schemas, retrieval pipelines, and governance controls.",
-      "groups": [
-        {
-          "name": "Enterprise & solution architecture",
-          "items": ["TOGAF-based architecture governance", "Target-state architecture & roadmaps", "Reference architectures & patterns", "Architecture Review Boards", "Design assurance & standards", "Architecture views & modeling", "Vendor & platform evaluation", "Build, buy, and fine-tune decisions"]
-        },
-        {
-          "name": "AI & machine learning",
-          "items": ["Agentic AI workflows & autonomy tiers", "RAG architecture & retrieval evaluation", "Knowledge graphs & semantic modeling", "Enterprise LLM platform architecture", "Governed vector stores", "MLOps & model lifecycle", "AI governance & model risk", "Evals & guardrails", "MCP and tool surfaces for agents"]
-        },
-        {
-          "name": "Data management & governance",
-          "items": ["Enterprise data strategy", "Data governance operating models", "Master Data Management (MDM)", "Entity resolution & survivorship", "Data quality frameworks & DQ KPIs", "Metadata management & data catalogs", "Column-level lineage", "Stewardship models", "Canonical & enterprise data modeling", "Data products, mesh & fabric", "Policy-as-code & privacy controls"]
-        },
-        {
-          "name": "Platforms, cloud & engineering",
-          "items": ["Snowflake", "Databricks", "Informatica IDMC — MDM, DQ, AXON, EDC", "AWS", "Azure", "Neo4j", "Lakehouse & open table formats", "Operational data stores", "Streaming & CDC", "Microservices & API architecture", "Erwin / PowerDesigner", "Spotfire", "Hadoop / Spark", "Cloud security & IAM", "FinOps & unit economics"]
-        },
-        {
-          "name": "Regulated-environment architecture",
-          "items": ["FDA 21 CFR Part 11", "ICH GCP E6(R3)", "HIPAA", "AML / BSA — OCC & FinCEN", "Liquidity risk reporting", "Audit-ready lineage & evidence", "Data classification & sovereignty"]
-        }
-      ]
-    },
-    {
       "id": "leadership",
-      "kicker": "Pillar 02",
+      "kicker": "Pillar 01",
       "title": "Leadership & people management",
       "lede": "More than 25 years of hiring, developing, and mentoring teams, with accountability for delivery quality and commercial results.",
       "groups": [
         {
           "name": "Building & growing teams",
-          "items": ["Hiring & workforce planning", "Interviewing & onboarding", "Succession planning", "Career development & progression paths", "Performance management", "Mentoring & coaching senior architects", "Architecture capability maturity", "Skills uplift & role redefinition"]
+          "items": [
+            "Hiring & workforce planning",
+            "Interviewing & onboarding",
+            "Succession planning",
+            "Career development & progression paths",
+            "Performance management",
+            "Mentoring & coaching senior architects",
+            "Architecture capability maturity",
+            "Skills uplift & role redefinition"
+          ]
         },
         {
           "name": "Executive engagement",
-          "items": ["C-suite workshops & discovery", "Business-to-technology translation", "Business case & investment narrative", "Board-ready roadmaps", "Stakeholder alignment across business, IT & data science", "Advisory leadership", "Early escalation of delivery risk"]
+          "items": [
+            "C-suite workshops & discovery",
+            "Business-to-technology translation",
+            "Business case & investment narrative",
+            "Board-ready roadmaps",
+            "Stakeholder alignment across business, IT & data science",
+            "Advisory leadership",
+            "Early escalation of delivery risk"
+          ]
         },
         {
           "name": "Commercial ownership",
-          "items": ["Engagement P&L", "Budget oversight & margin targets", "Revenue forecasting", "Effort estimation & solution costing", "Pricing strategy", "Proposal financial modeling", "Pre-sales & technical sales", "Vendor & partner relationships"]
+          "items": [
+            "Engagement P&L",
+            "Budget oversight & margin targets",
+            "Revenue forecasting",
+            "Effort estimation & solution costing",
+            "Pricing strategy",
+            "Proposal financial modeling",
+            "Pre-sales & technical sales",
+            "Vendor & partner relationships"
+          ]
         },
         {
           "name": "Delivery leadership",
-          "items": ["Program & portfolio management", "Delivery quality accountability", "Risk mitigation & escalation", "Global onshore / offshore delivery", "Cross-time-zone team leadership", "Multi-engagement portfolios", "Decommission accountability"]
+          "items": [
+            "Program & portfolio management",
+            "Delivery quality accountability",
+            "Risk mitigation & escalation",
+            "Global onshore / offshore delivery",
+            "Cross-time-zone team leadership",
+            "Multi-engagement portfolios",
+            "Decommission accountability"
+          ]
         },
         {
           "name": "How I lead",
-          "items": ["Influence without authority", "Accountable delivery culture", "Design decisions made in the open", "Coaching through patterns and trade-offs", "Governance designed to support delivery speed", "Building lasting team capability"]
+          "items": [
+            "Influence without authority",
+            "Accountable delivery culture",
+            "Design decisions made in the open",
+            "Coaching through patterns and trade-offs",
+            "Governance designed to support delivery speed",
+            "Building lasting team capability"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technical",
+      "kicker": "Pillar 02",
+      "title": "Technical expertise",
+      "lede": "I remain directly involved in designing reference architectures, canonical models, graph schemas, retrieval pipelines, and governance controls.",
+      "groups": [
+        {
+          "name": "Enterprise & solution architecture",
+          "items": [
+            "TOGAF-based architecture governance",
+            "Target-state architecture & roadmaps",
+            "Reference architectures & patterns",
+            "Architecture Review Boards",
+            "Design assurance & standards",
+            "Architecture views & modeling",
+            "Vendor & platform evaluation",
+            "Build, buy, and fine-tune decisions"
+          ]
+        },
+        {
+          "name": "AI & machine learning",
+          "items": [
+            "Agentic AI workflows & autonomy tiers",
+            "RAG architecture & retrieval evaluation",
+            "Knowledge graphs & semantic modeling",
+            "Enterprise LLM platform architecture",
+            "Governed vector stores",
+            "MLOps & model lifecycle",
+            "AI governance & model risk",
+            "Evals & guardrails",
+            "MCP and tool surfaces for agents"
+          ]
+        },
+        {
+          "name": "Data management & governance",
+          "items": [
+            "Enterprise data strategy",
+            "Data governance operating models",
+            "Master Data Management (MDM)",
+            "Entity resolution & survivorship",
+            "Data quality frameworks & DQ KPIs",
+            "Metadata management & data catalogs",
+            "Column-level lineage",
+            "Stewardship models",
+            "Canonical & enterprise data modeling",
+            "Data products, mesh & fabric",
+            "Policy-as-code & privacy controls"
+          ]
+        },
+        {
+          "name": "Platforms, cloud & engineering",
+          "items": [
+            "Snowflake",
+            "Databricks",
+            "Informatica IDMC — MDM, DQ, AXON, EDC",
+            "AWS",
+            "Azure",
+            "Neo4j",
+            "Lakehouse & open table formats",
+            "Operational data stores",
+            "Streaming & CDC",
+            "Microservices & API architecture",
+            "Erwin / PowerDesigner",
+            "Spotfire",
+            "Hadoop / Spark",
+            "Cloud security & IAM",
+            "FinOps & unit economics"
+          ]
+        },
+        {
+          "name": "Regulated-environment architecture",
+          "items": [
+            "FDA 21 CFR Part 11",
+            "ICH GCP E6(R3)",
+            "HIPAA",
+            "AML / BSA — OCC & FinCEN",
+            "Liquidity risk reporting",
+            "Audit-ready lineage & evidence",
+            "Data classification & sovereignty"
+          ]
         }
       ]
     }

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>An end-to-end AI-ready Azure architecture — Ravi Rali</title>
+<meta name="description" content="Being AI-ready is mostly a data-architecture problem, not a model problem. This is the reference architecture I use to make an Azure estate governed, well-shaped, and ready for retrieval and agents — built on Microsoft Fabric.">
+<link rel="canonical" href="https://ravikrali.github.io/resume/perspectives/ai-ready-azure-architecture.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="An end-to-end AI-ready Azure architecture — Ravi Rali">
+<meta property="og:description" content="Being AI-ready is mostly a data-architecture problem, not a model problem. This is the reference architecture I use to make an Azure estate governed, well-shaped, and ready for retrieval and agents — built on Microsoft Fabric.">
+<meta property="og:url" content="https://ravikrali.github.io/resume/perspectives/ai-ready-azure-architecture.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0d2340">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&family=Archivo:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="shell masthead__in">
+    <a class="brand" href="../index.html">
+      Ravi&nbsp;Rali
+      <span class="brand__mark">Enterprise AI &amp; Data</span>
+    </a>
+    <nav class="navlinks" aria-label="Primary">
+      <a href="../index.html#value">Value</a>
+      <a href="../index.html#roadmap">Roadmap</a>
+      <a href="../index.html#skills">Skills</a>
+      <a href="../index.html#writing">Writing</a>
+      <a class="nav-keep" href="../perspectives/index.html" aria-current="page">Perspectives</a>
+      <a class="btn" href="../index.html#contact">Get in touch <svg class="arw" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M1 6h10M7 2l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/></svg></a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="povhero">
+  <div class="shell">
+    <p class="eyebrow"><a href="index.html" style="text-decoration:none">Perspectives</a></p>
+    <div class="povhero__num" aria-hidden="true">13</div>
+    <h1>An end-to-end AI-ready Azure architecture</h1>
+    <p class="povhero__stand">Being AI-ready is mostly a data-architecture problem, not a model problem. This is the reference architecture I use to make an Azure estate governed, well-shaped, and ready for retrieval and agents — built on Microsoft Fabric.</p>
+    <div class="povmeta">
+      <span>Enterprise AI Architect &middot; Enterprise Data Architect</span>
+      <span>Point of view</span>
+    </div>
+  </div>
+</section>
+
+<section class="shell" style="padding-bottom:clamp(3rem,7vw,6rem)">
+  <div class="reqcard">
+    <p class="reqcard__k">The requirement this answers</p>
+    <p class="reqcard__v">&ldquo;Design an end-to-end, production-grade Azure architecture that is ready for AI&rdquo;</p>
+  </div>
+
+  <p class="position">Make the data estate governed and well-shaped first; the AI layer is only as good as the Gold data and the lineage beneath it.</p>
+
+  <figure class="povdiagram"><img src="../assets/img/ai-ready-azure-architecture.svg" alt="End-to-end AI-ready Azure architecture on Microsoft Fabric: sources feed Azure Data Factory ingestion into OneLake organized as a Bronze, Silver, Gold Medallion lakehouse with Synapse Data Engineering and Data Warehouse compute and a Profisee MDM layer; the Gold layer serves Power BI Direct Lake, Real-Time Intelligence, and an AI layer of Azure OpenAI, RAG, a knowledge graph, and agents; Microsoft Purview governs catalog and lineage and Microsoft Entra ID governs identity and security across every layer." loading="lazy"><figcaption>Reference architecture — an AI-ready Azure estate on Microsoft Fabric, with Purview governance and Entra ID identity spanning every layer.</figcaption></figure>
+
+  <div class="prose"><section><h2>One estate, not a pile of services</h2><p>The failure mode I see most is a stack of disconnected Azure services — a lake here, a warehouse there, a separate catalog, three copies of the same data — that nobody can govern or trace. I standardize on Microsoft Fabric so the estate is one logical thing: OneLake keeps a single copy of data in open Delta format, and every engine reads it in place instead of making another copy.</p>
+<p>The workloads then sit on that one copy. Azure Data Factory handles ingestion and Dataflows Gen2; Synapse Data Engineering on Spark and Synapse Data Warehouse on T-SQL do transformation and serving; Real-Time Intelligence handles streaming; and Power BI reads the Gold layer directly through Direct Lake, so reporting needs no separate extract.</p></section><section><h2>Medallion is the contract between layers</h2><p>I organize OneLake on a Medallion standard — Bronze for raw immutable landing, Silver for cleansed and conformed data, Gold for curated products and semantics. The value is not the three words; it is that each layer has a clear contract, so engineers know where logic belongs and reviewers know what to check.</p>
+<p>Master data is what makes Silver and Gold trustworthy. A Profisee-based multi-domain MDM layer resolves and survives the key entities — sites, investigators, customers, products — and feeds mastered domains into the curated layer, so analytics and AI reference one agreed version rather than reconciling five.</p></section><section><h2>The AI layer is a consumer of governed data</h2><p>Only once Gold is trustworthy do I wire the AI layer on top. Retrieval-augmented generation reads from a governed vector store built off curated content; a knowledge graph carries the entity and semantic relationships that plain text retrieval misses; and Azure OpenAI and AI Foundry provide the managed model endpoints. Agents and Copilot experiences call these through governed interfaces, so every answer traces back to a sourced, permissioned record.</p>
+<p>The ordering matters. RAG grounded on ungoverned data inherits every duplicate and quality problem beneath it. Fixing the data estate first is what makes the AI layer defensible in a regulated setting.</p></section><section><h2>Governance and identity run underneath everything</h2><p>Two capabilities span every layer rather than bolting on at the end. Microsoft Purview provides the catalog, column-level lineage, classification, and sensitivity labels, so I can show where any figure came from and what policy applies to it. Microsoft Entra ID provides identity, conditional access, and role-based permissions, extended with private endpoints, network isolation, and Key Vault for secrets.</p>
+<p>Designed in from the start, these turn AI-ready into something auditable — the difference between a demo and a platform an OCC, FDA, or internal-audit reviewer will accept.</p></section></div>
+
+  <div class="twoup">
+    <div class="twoup__col">
+      <h3>How I apply it</h3>
+      <ul class="ticklist"><li>Standardize on OneLake so every engine reads one copy instead of making its own</li><li>Give each Medallion layer an explicit contract, and put MDM-mastered entities into Silver and Gold</li><li>Treat the vector store and knowledge graph as governed data products, not side databases</li><li>Design Purview lineage and Entra ID access in from day one, not as a later hardening pass</li></ul>
+    </div>
+    <div class="twoup__col">
+      <h3>What good looks like</h3>
+      <ul class="ticklist"><li>Any number in a report or an AI answer traces back to a source through Purview lineage</li><li>There is one mastered version of each key entity, not one per system</li><li>Reporting reads Gold through Direct Lake with no separate extract to maintain</li><li>Access and classification are enforced by policy, not by who remembers the rule</li></ul>
+    </div>
+  </div>
+
+  
+
+  <nav class="pager" aria-label="More perspectives">
+    <a href="operating-model.html"><span class="k">Previous</span><span class="t">Ownership and operating model in data programs</span></a>
+    <a class="is-empty" href="#"><span class="k">Next</span><span class="t">&mdash;</span></a>
+  </nav>
+</section>
+</main>
+<footer class="footer">
+  <div class="shell footer__in">
+    <span>&copy; <span data-year>2026</span> Ravi Kiran Rali</span>
+    <span>Built as a static site &middot; <a href="https://github.com/ravikrali/resume">source</a></span>
+    <span><a href="https://www.linkedin.com/in/ravirali">LinkedIn</a> &middot; <a href="mailto:rali.rk@gmail.com">Email</a></span>
+  </div>
+</footer>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>

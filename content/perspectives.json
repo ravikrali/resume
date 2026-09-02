@@ -4,7 +4,10 @@
     "num": "01",
     "title": "AI strategy as a portfolio decision",
     "requirement": "Define and drive the enterprise AI strategy and roadmap",
-    "roles": ["Enterprise AI Architect", "Director, AI & Data Management"],
+    "roles": [
+      "Enterprise AI Architect",
+      "Director, AI & Data Management"
+    ],
     "standfirst": "Most AI programs run into difficulty at problem selection rather than model selection. The work is choosing which expensive, repetitive workflows deserve funding, and declining the rest.",
     "position": "Start from a costly workflow rather than from a capability you want to use.",
     "sections": [
@@ -43,7 +46,10 @@
       "Leadership can state the purpose of the AI portfolio in one sentence"
     ],
     "links": [
-      { "label": "Full note: Thought Leadership in AI Strategy", "url": "https://ravikrali.github.io/blogAIStrategy/" }
+      {
+        "label": "Full note: Thought Leadership in AI Strategy",
+        "url": "https://ravikrali.github.io/blogAIStrategy/"
+      }
     ]
   },
   {
@@ -51,7 +57,10 @@
     "num": "02",
     "title": "Measuring return on AI investment",
     "requirement": "Own the business case and demonstrate measurable value from AI investment",
-    "roles": ["Director, AI & Data Management", "Enterprise AI Architect"],
+    "roles": [
+      "Director, AI & Data Management",
+      "Enterprise AI Architect"
+    ],
     "standfirst": "Around 79% of organizations report productivity gains from AI, and about 29% can measure the return with confidence. Closing that gap is mostly a measurement design problem.",
     "position": "Set the baseline before you build, budget the run cost, and re-measure at every stage.",
     "sections": [
@@ -89,7 +98,10 @@
       "The team can name what was decommissioned because of the new system"
     ],
     "links": [
-      { "label": "Full note: The AI Investment Decision Guide", "url": "https://ravikrali.github.io/blogAIInvestmentGuide/" }
+      {
+        "label": "Full note: The AI Investment Decision Guide",
+        "url": "https://ravikrali.github.io/blogAIInvestmentGuide/"
+      }
     ]
   },
   {
@@ -97,7 +109,11 @@
     "num": "03",
     "title": "AI readiness depends on the data foundation",
     "requirement": "Ensure enterprise data is AI-ready and fit for GenAI and agentic consumption",
-    "roles": ["Enterprise AI Architect", "Enterprise Data Architect", "Director, AI & Data Management"],
+    "roles": [
+      "Enterprise AI Architect",
+      "Enterprise Data Architect",
+      "Director, AI & Data Management"
+    ],
     "standfirst": "Around 15% of organizations report data foundations adequate for agentic AI. Metadata, lineage, quality, MDM, and semantics are the work that closes the gap.",
     "position": "Treat metadata, lineage, quality, MDM, and semantics as deliverables rather than prerequisites to defer.",
     "sections": [
@@ -135,7 +151,10 @@
       "The derivation of an AI answer can be shown to an auditor"
     ],
     "links": [
-      { "label": "Related: Data Engineering, Rebuilt by AI", "url": "https://ravikrali.github.io/Data-Engineering/" }
+      {
+        "label": "Related: Data Engineering, Rebuilt by AI",
+        "url": "https://ravikrali.github.io/Data-Engineering/"
+      }
     ]
   },
   {
@@ -143,7 +162,10 @@
     "num": "04",
     "title": "Defining autonomy boundaries for AI agents",
     "requirement": "Architect agentic AI solutions with appropriate guardrails and human oversight",
-    "roles": ["Enterprise AI Architect", "Director, AI & Data Management"],
+    "roles": [
+      "Enterprise AI Architect",
+      "Director, AI & Data Management"
+    ],
     "standfirst": "Agentic systems carry a different risk profile from static models because they write as well as read. The design question is what an agent may do without supervision.",
     "position": "Define, per workflow, what the agent does unattended, what requires approval, and what stays manual.",
     "sections": [
@@ -187,7 +209,10 @@
     "num": "05",
     "title": "The semantic layer in retrieval and knowledge graph design",
     "requirement": "Design RAG, knowledge graph and semantic search architectures",
-    "roles": ["Enterprise AI Architect", "Enterprise Data Architect"],
+    "roles": [
+      "Enterprise AI Architect",
+      "Enterprise Data Architect"
+    ],
     "standfirst": "Natural-language querying over raw physical tables produces fluent answers with unreliable numbers. One governed definition of each entity and metric, plus a graph for the relationships, is what fixes it.",
     "position": "Retrieval quality is largely a data modeling problem.",
     "sections": [
@@ -231,7 +256,10 @@
     "num": "06",
     "title": "Data governance that supports delivery",
     "requirement": "Establish enterprise data governance frameworks, policies and stewardship",
-    "roles": ["Director, AI & Data Management", "Enterprise Data Architect"],
+    "roles": [
+      "Director, AI & Data Management",
+      "Enterprise Data Architect"
+    ],
     "standfirst": "Governance implemented as a permission queue gets worked around. Governance implemented as paved roads, defaults, and machine-readable policy gets used, because it is the easiest path.",
     "position": "Encode policy so the platform enforces it, and reserve human judgment for ambiguity.",
     "sections": [
@@ -275,7 +303,10 @@
     "num": "07",
     "title": "Modernizing MDM for AI workloads",
     "requirement": "Lead Master Data Management strategy, platform selection and implementation",
-    "roles": ["Director, AI & Data Management", "Enterprise Data Architect"],
+    "roles": [
+      "Director, AI & Data Management",
+      "Enterprise Data Architect"
+    ],
     "standfirst": "MDM hubs were designed for rules authored upfront, batch reconciliation overnight, and stewards clearing queues. Those assumptions need revisiting when AI agents are among the consumers.",
     "position": "Models propose truth, events settle it, and stewards adjudicate policy rather than transactions.",
     "sections": [
@@ -315,7 +346,10 @@
       "Unit cost per mastered record is falling"
     ],
     "links": [
-      { "label": "Full thesis: The AI-Native MDM Thesis", "url": "https://ravikrali.github.io/MDM-AI-Strategy/" }
+      {
+        "label": "Full thesis: The AI-Native MDM Thesis",
+        "url": "https://ravikrali.github.io/MDM-AI-Strategy/"
+      }
     ]
   },
   {
@@ -323,7 +357,10 @@
     "num": "08",
     "title": "Reallocating data engineering capacity with AI",
     "requirement": "Modernize the enterprise data platform and data engineering function",
-    "roles": ["Enterprise Data Architect", "Director, AI & Data Management"],
+    "roles": [
+      "Enterprise Data Architect",
+      "Director, AI & Data Management"
+    ],
     "standfirst": "Around 53% of data engineering capacity goes to maintaining and troubleshooting existing pipelines, with schema drift the largest single category. This is a capacity reallocation opportunity.",
     "position": "Pipelines you specify, behavior that adapts, context as the deliverable, and the trust plane built first.",
     "sections": [
@@ -362,7 +399,10 @@
       "Legacy platforms are switched off on the dates committed"
     ],
     "links": [
-      { "label": "Full note: Data Engineering, Rebuilt by AI", "url": "https://ravikrali.github.io/Data-Engineering/" }
+      {
+        "label": "Full note: Data Engineering, Rebuilt by AI",
+        "url": "https://ravikrali.github.io/Data-Engineering/"
+      }
     ]
   },
   {
@@ -370,7 +410,10 @@
     "num": "09",
     "title": "Making architecture review boards effective",
     "requirement": "Establish architecture governance, standards, guardrails and design assurance",
-    "roles": ["Enterprise Data Architect", "Enterprise AI Architect"],
+    "roles": [
+      "Enterprise Data Architect",
+      "Enterprise AI Architect"
+    ],
     "standfirst": "A review board earns its place by settling decisions once, so teams do not have to reopen them. Its output should be fewer open questions, not more meetings.",
     "position": "Govern the small number of decisions that are expensive to reverse and delegate the rest in writing.",
     "sections": [
@@ -415,7 +458,11 @@
     "num": "10",
     "title": "Explainability as an architecture requirement in regulated environments",
     "requirement": "Deliver AI and data solutions within regulated, audited environments",
-    "roles": ["Enterprise AI Architect", "Director, AI & Data Management", "Enterprise Data Architect"],
+    "roles": [
+      "Enterprise AI Architect",
+      "Director, AI & Data Management",
+      "Enterprise Data Architect"
+    ],
     "standfirst": "Life sciences, banking, and healthcare regulators ask how an answer was derived, who could see the inputs, and whether you can demonstrate both months later.",
     "position": "Design the evidence trail alongside the capability, because retrofitting it costs several times more.",
     "sections": [
@@ -459,7 +506,10 @@
     "num": "11",
     "title": "Developing architects and technical leads",
     "requirement": "Lead, mentor and grow a team of architects and technical leads",
-    "roles": ["Director, AI & Data Management", "Enterprise AI Architect"],
+    "roles": [
+      "Director, AI & Data Management",
+      "Enterprise AI Architect"
+    ],
     "standfirst": "The measure of a senior architecture role is what the organization can decide well without you in the room.",
     "position": "Teach the pattern and the trade-off so the team can reach the answer independently.",
     "sections": [
@@ -503,7 +553,10 @@
     "num": "12",
     "title": "Ownership and operating model in data programs",
     "requirement": "Define the target operating model for data and AI across the enterprise",
-    "roles": ["Director, AI & Data Management", "Enterprise Data Architect"],
+    "roles": [
+      "Director, AI & Data Management",
+      "Enterprise Data Architect"
+    ],
     "standfirst": "Unclear ownership, limited leadership direction, and weak upstream requirements rank above technical debt as constraints on data programs. Architecture cannot resolve an ownership gap.",
     "position": "Ownership, decision rights, and decommission accountability are first-phase deliverables.",
     "sections": [
@@ -542,7 +595,70 @@
       "Adoption is measured, and low adoption triggers a response"
     ],
     "links": [
-      { "label": "Related: The AI-Powered Hybrid FSO-FSP Operating Model", "url": "https://ravikrali.github.io/Hybrid-FSO-FSP-Business-Strategy/" }
+      {
+        "label": "Related: The AI-Powered Hybrid FSO-FSP Operating Model",
+        "url": "https://ravikrali.github.io/Hybrid-FSO-FSP-Business-Strategy/"
+      }
     ]
+  },
+  {
+    "slug": "ai-ready-azure-architecture",
+    "num": "13",
+    "title": "An end-to-end AI-ready Azure architecture",
+    "requirement": "Design an end-to-end, production-grade Azure architecture that is ready for AI",
+    "roles": [
+      "Enterprise AI Architect",
+      "Enterprise Data Architect"
+    ],
+    "standfirst": "Being AI-ready is mostly a data-architecture problem, not a model problem. This is the reference architecture I use to make an Azure estate governed, well-shaped, and ready for retrieval and agents — built on Microsoft Fabric.",
+    "position": "Make the data estate governed and well-shaped first; the AI layer is only as good as the Gold data and the lineage beneath it.",
+    "sections": [
+      {
+        "h": "One estate, not a pile of services",
+        "p": [
+          "The failure mode I see most is a stack of disconnected Azure services — a lake here, a warehouse there, a separate catalog, three copies of the same data — that nobody can govern or trace. I standardize on Microsoft Fabric so the estate is one logical thing: OneLake keeps a single copy of data in open Delta format, and every engine reads it in place instead of making another copy.",
+          "The workloads then sit on that one copy. Azure Data Factory handles ingestion and Dataflows Gen2; Synapse Data Engineering on Spark and Synapse Data Warehouse on T-SQL do transformation and serving; Real-Time Intelligence handles streaming; and Power BI reads the Gold layer directly through Direct Lake, so reporting needs no separate extract."
+        ]
+      },
+      {
+        "h": "Medallion is the contract between layers",
+        "p": [
+          "I organize OneLake on a Medallion standard — Bronze for raw immutable landing, Silver for cleansed and conformed data, Gold for curated products and semantics. The value is not the three words; it is that each layer has a clear contract, so engineers know where logic belongs and reviewers know what to check.",
+          "Master data is what makes Silver and Gold trustworthy. A Profisee-based multi-domain MDM layer resolves and survives the key entities — sites, investigators, customers, products — and feeds mastered domains into the curated layer, so analytics and AI reference one agreed version rather than reconciling five."
+        ]
+      },
+      {
+        "h": "The AI layer is a consumer of governed data",
+        "p": [
+          "Only once Gold is trustworthy do I wire the AI layer on top. Retrieval-augmented generation reads from a governed vector store built off curated content; a knowledge graph carries the entity and semantic relationships that plain text retrieval misses; and Azure OpenAI and AI Foundry provide the managed model endpoints. Agents and Copilot experiences call these through governed interfaces, so every answer traces back to a sourced, permissioned record.",
+          "The ordering matters. RAG grounded on ungoverned data inherits every duplicate and quality problem beneath it. Fixing the data estate first is what makes the AI layer defensible in a regulated setting."
+        ]
+      },
+      {
+        "h": "Governance and identity run underneath everything",
+        "p": [
+          "Two capabilities span every layer rather than bolting on at the end. Microsoft Purview provides the catalog, column-level lineage, classification, and sensitivity labels, so I can show where any figure came from and what policy applies to it. Microsoft Entra ID provides identity, conditional access, and role-based permissions, extended with private endpoints, network isolation, and Key Vault for secrets.",
+          "Designed in from the start, these turn AI-ready into something auditable — the difference between a demo and a platform an OCC, FDA, or internal-audit reviewer will accept."
+        ]
+      }
+    ],
+    "apply": [
+      "Standardize on OneLake so every engine reads one copy instead of making its own",
+      "Give each Medallion layer an explicit contract, and put MDM-mastered entities into Silver and Gold",
+      "Treat the vector store and knowledge graph as governed data products, not side databases",
+      "Design Purview lineage and Entra ID access in from day one, not as a later hardening pass"
+    ],
+    "signals": [
+      "Any number in a report or an AI answer traces back to a source through Purview lineage",
+      "There is one mastered version of each key entity, not one per system",
+      "Reporting reads Gold through Direct Lake with no separate extract to maintain",
+      "Access and classification are enforced by policy, not by who remembers the rule"
+    ],
+    "links": [],
+    "diagram": {
+      "src": "../assets/img/ai-ready-azure-architecture.svg",
+      "alt": "End-to-end AI-ready Azure architecture on Microsoft Fabric: sources feed Azure Data Factory ingestion into OneLake organized as a Bronze, Silver, Gold Medallion lakehouse with Synapse Data Engineering and Data Warehouse compute and a Profisee MDM layer; the Gold layer serves Power BI Direct Lake, Real-Time Intelligence, and an AI layer of Azure OpenAI, RAG, a knowledge graph, and agents; Microsoft Purview governs catalog and lineage and Microsoft Entra ID governs identity and security across every layer.",
+      "caption": "Reference architecture — an AI-ready Azure estate on Microsoft Fabric, with Purview governance and Entra ID identity spanning every layer."
+    }
   }
 ]
