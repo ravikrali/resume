@@ -76,7 +76,7 @@ Append to `content/perspectives.json` and rebuild. The slug becomes the filename
 | `--navy` | `#0d2340` | Foreground text, dark navy |
 | `--flame` | `#d62606` | Buttons, actions, metrics, accents |
 
-Typography is Fraunces (display), Archivo (body) and IBM Plex Mono (metadata), loaded from Google Fonts. Everything else is in `assets/css/site.css`, organised in numbered sections.
+Typography is Geist (display and body) and Geist Mono (metadata), loaded from Google Fonts, matching r2dw.com. Everything else is in `assets/css/site.css`, organised in numbered sections.
 
 `assets/js/site.js` has no dependencies and handles four things: the sticky masthead, scroll reveals, the roadmap accordion, and the footer year. Without JavaScript the roadmap panels render open, so no content is ever unreachable.
 

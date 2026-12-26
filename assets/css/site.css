@@ -35,9 +35,9 @@
   --flame-line:   rgba(214, 38, 6, .28);
 
   /* Type */
-  --display: "Fraunces", "Iowan Old Style", Georgia, serif;
-  --sans:    "Archivo", "Helvetica Neue", Helvetica, sans-serif;
-  --mono:    "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --display: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --sans:    "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono:    "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
   /* Fluid scale */
   --t-xs:   0.6875rem;
@@ -110,7 +110,7 @@ body::before {
 
 img { max-width: 100%; display: block; }
 figure { margin: 0; }
-h1, h2, h3, h4 { margin: 0; font-weight: 500; text-wrap: balance; }
+h1, h2, h3, h4 { margin: 0; font-weight: 600; text-wrap: balance; }
 p { margin: 0; text-wrap: pretty; }
 ul, ol { margin: 0; padding: 0; list-style: none; }
 
@@ -154,9 +154,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 
 .display {
   font-family: var(--display);
-  font-weight: 400;
-  font-variation-settings: "opsz" 40, "SOFT" 12, "WONK" 1;
-  letter-spacing: -.018em;
+  font-weight: 700;
+  letter-spacing: -.022em;
   line-height: 1.04;
   color: var(--navy);
 }
@@ -263,7 +262,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   gap: .65rem;
   text-decoration: none;
   font-family: var(--display);
-  font-variation-settings: "opsz" 20, "SOFT" 10;
+  font-weight: 600;
   font-size: 1.15rem;
   letter-spacing: -.01em;
   color: var(--navy);
@@ -341,7 +340,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 
 .hero__name {
   font-size: var(--t-4xl);
-  font-variation-settings: "opsz" 144, "SOFT" 14, "WONK" 1;
+  font-weight: 700;
   line-height: .92;
   margin-block: 1.4rem .1rem;
 }
@@ -369,9 +368,10 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 
 .hero__tagline {
   font-family: var(--display);
-  font-variation-settings: "opsz" 28, "SOFT" 10;
+  font-weight: 500;
   font-size: var(--t-xl);
   line-height: 1.38;
+  letter-spacing: -.012em;
   color: var(--ink);
   max-width: 34ch;
   margin-top: 2rem;
@@ -444,9 +444,10 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 }
 .metric__fig {
   font-family: var(--display);
-  font-variation-settings: "opsz" 60, "SOFT" 10;
+  font-weight: 700;
   font-size: clamp(2rem, 3.4vw, 3rem);
   line-height: 1;
+  letter-spacing: -.03em;
   color: var(--navy);
   display: flex;
   align-items: baseline;
@@ -504,10 +505,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 }
 .value__card h3 {
   font-family: var(--display);
-  font-variation-settings: "opsz" 24, "SOFT" 10;
+  font-weight: 600;
   font-size: 1.3rem;
   line-height: 1.2;
   color: var(--navy);
+  letter-spacing: -.02em;
 }
 .value__card p { font-size: var(--t-sm); color: var(--ink-2); line-height: 1.6; }
 .value__proof {
@@ -669,11 +671,12 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .rm__title { min-width: 0; }
 .rm__role {
   font-family: var(--display);
-  font-variation-settings: "opsz" 26, "SOFT" 10;
+  font-weight: 600;
   font-size: clamp(1.1rem, 1.7vw, 1.4rem);
   line-height: 1.22;
   color: var(--navy);
   display: block;
+  letter-spacing: -.02em;
 }
 .rm__org {
   display: block;
@@ -728,11 +731,12 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 
 .rm__headline {
   font-family: var(--display);
-  font-variation-settings: "opsz" 26, "SOFT" 10;
+  font-weight: 500;
   font-size: var(--t-lg);
   line-height: 1.4;
   color: var(--navy);
   margin-bottom: .9rem;
+  letter-spacing: -.012em;
 }
 .rm__context { font-size: var(--t-sm); color: var(--ink-2); line-height: 1.66; max-width: 62ch; }
 
@@ -751,11 +755,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .rm__outcome:first-child { border-top: 0; padding-top: 0; }
 .rm__metric {
   font-family: var(--display);
-  font-variation-settings: "opsz" 30, "SOFT" 10;
+  font-weight: 700;
   font-size: 1.4rem;
   line-height: 1.1;
   color: var(--flame);
-  letter-spacing: -.01em;
+  letter-spacing: -.02em;
 }
 .rm__metric .u { font-family: var(--mono); font-size: .48em; letter-spacing: .04em; display: block; margin-top: .2rem; color: var(--ink-3); text-transform: uppercase; }
 .rm__outcome--plain .rm__metric::before {
@@ -824,10 +828,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 }
 .pillar h3 {
   font-family: var(--display);
-  font-variation-settings: "opsz" 40, "SOFT" 12;
+  font-weight: 600;
   font-size: var(--t-xl);
   color: var(--navy);
   margin-top: .7rem;
+  letter-spacing: -.02em;
 }
 .pillar__lede { font-size: var(--t-sm); color: var(--ink-2); line-height: 1.62; margin-top: .9rem; max-width: 46ch; }
 
@@ -908,10 +913,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .povcard__num { color: var(--flame); }
 .povcard h3 {
   font-family: var(--display);
-  font-variation-settings: "opsz" 28, "SOFT" 10;
+  font-weight: 600;
   font-size: 1.28rem;
   line-height: 1.24;
   color: var(--navy);
+  letter-spacing: -.02em;
 }
 .povcard__req {
   font-size: var(--t-sm);
@@ -949,7 +955,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   padding: 1.35rem 0;
   border-bottom: 1px solid var(--rule-soft);
 }
-.cred strong { font-weight: 500; font-size: var(--t-lg); color: var(--navy); font-family: var(--display); font-variation-settings: "opsz" 24, "SOFT" 10; }
+.cred strong { font-weight: 600; font-size: var(--t-lg); color: var(--navy); font-family: var(--display); letter-spacing: -.02em; }
 .cred span { font-size: var(--t-sm); color: var(--ink-3); }
 .cred time { font-family: var(--mono); font-size: var(--t-sm); color: var(--flame); text-align: right; }
 @media (max-width: 700px) {
@@ -972,11 +978,12 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 @media (max-width: 860px) { .contact__grid { grid-template-columns: 1fr; align-items: start; } }
 .contact h2 {
   font-family: var(--display);
-  font-variation-settings: "opsz" 72, "SOFT" 14, "WONK" 1;
+  font-weight: 700;
   font-size: var(--t-3xl);
   color: var(--surface-hi);
   line-height: 1.02;
   margin-top: 1.3rem;
+  letter-spacing: -.02em;
 }
 .contact p { color: rgba(237,241,247,.72); max-width: 46ch; margin-top: 1.5rem; font-size: var(--t-lg); }
 .contact__list { display: grid; gap: 1px; background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.14); }
@@ -1025,7 +1032,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .povhero { padding-block: clamp(2.5rem, 6vw, 5rem) clamp(2rem, 4vw, 3.25rem); }
 .povhero__num {
   font-family: var(--display);
-  font-variation-settings: "opsz" 144, "SOFT" 14, "WONK" 1;
+  font-weight: 700;
   font-size: clamp(4rem, 12vw, 9rem);
   line-height: .8;
   color: var(--flame-tint);
@@ -1035,12 +1042,13 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 }
 .povhero h1 {
   font-family: var(--display);
-  font-variation-settings: "opsz" 96, "SOFT" 14, "WONK" 1;
+  font-weight: 700;
   font-size: var(--t-3xl);
   line-height: 1.03;
   color: var(--navy);
   max-width: 20ch;
   margin-top: -1.25rem;
+  letter-spacing: -.02em;
 }
 .povhero__stand {
   font-size: var(--t-lg);
@@ -1087,17 +1095,19 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 }
 .reqcard__v {
   font-family: var(--display);
-  font-variation-settings: "opsz" 24, "SOFT" 10;
+  font-weight: 500;
   font-size: var(--t-lg);
   line-height: 1.35;
   color: var(--navy);
+  letter-spacing: -.012em;
 }
 
 .position {
   font-family: var(--display);
-  font-variation-settings: "opsz" 40, "SOFT" 12;
+  font-weight: 500;
   font-size: var(--t-xl);
   line-height: 1.36;
+  letter-spacing: -.012em;
   color: var(--navy);
   padding: 1.6rem 0 1.6rem 1.6rem;
   border-left: 2px solid var(--flame);
@@ -1109,13 +1119,14 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .prose section + section { margin-top: clamp(2.25rem, 4vw, 3rem); }
 .prose h2 {
   font-family: var(--display);
-  font-variation-settings: "opsz" 36, "SOFT" 12;
+  font-weight: 600;
   font-size: var(--t-xl);
   color: var(--navy);
   margin-bottom: 1rem;
   display: flex;
   gap: .8rem;
   align-items: baseline;
+  letter-spacing: -.02em;
 }
 .prose h2::before {
   content: "";
@@ -1192,10 +1203,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 }
 .pager .t {
   font-family: var(--display);
-  font-variation-settings: "opsz" 24, "SOFT" 10;
+  font-weight: 600;
   font-size: 1.1rem;
   line-height: 1.28;
   color: var(--navy);
+  letter-spacing: -.02em;
 }
 .pager a.is-empty { pointer-events: none; opacity: .4; }
 
@@ -1312,10 +1324,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 
 .writ__title {
   font-family: var(--display);
-  font-variation-settings: "opsz" 30, "SOFT" 10;
+  font-weight: 600;
   font-size: clamp(1.15rem, 1.7vw, 1.45rem);
   line-height: 1.24;
   color: var(--navy);
+  letter-spacing: -.02em;
 }
 .writ__title a { text-decoration: none; transition: color .2s var(--ease); }
 .writ__title a:hover { color: var(--flame); }

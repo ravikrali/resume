@@ -24,9 +24,8 @@ POV_DIR = ROOT / "perspectives"
 SITE_URL = "https://ravikrali.github.io/resume"
 FONTS = (
     "https://fonts.googleapis.com/css2"
-    "?family=Fraunces:opsz,wght@9..144,300..700"
-    "&family=Archivo:wght@400;500;600"
-    "&family=IBM+Plex+Mono:wght@400;500"
+    "?family=Geist:wght@300..700"
+    "&family=Geist+Mono:wght@400..600"
     "&display=swap"
 )
 
