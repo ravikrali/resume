@@ -295,7 +295,9 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   transition: color .2s var(--ease), border-color .2s var(--ease);
 }
 .navlinks a:hover, .navlinks a[aria-current="page"] { color: var(--flame); border-bottom-color: var(--flame); }
-.navlinks .btn { padding: .55rem 1rem; font-size: var(--t-xs); }
+/* .navlinks a sets a slate colour that outranks .btn on specificity, which
+   left the red CTA with near-invisible text. Restore the button colour. */
+.navlinks .btn { padding: .55rem 1rem; font-size: var(--t-xs); color: var(--btn-fg); }
 .navlinks .btn:hover { color: #fff; border-bottom-color: var(--flame-deep); }
 
 @media (max-width: 880px) {
@@ -341,10 +343,25 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .hero__name {
   font-size: var(--t-4xl);
   font-weight: 700;
-  line-height: .92;
+  line-height: .95;
+  /* All-caps needs far less negative tracking than the mixed-case .display. */
+  letter-spacing: -.01em;
+  text-transform: uppercase;
   margin-block: 1.4rem .1rem;
 }
-.hero__name .surname { display: block; color: var(--navy-mid); }
+.hero__name .surname { color: var(--navy-mid); }
+
+/* The formal full name, subordinate to the wordmark and distinct from the
+   mono role row below it. */
+.hero__fullname {
+  font-family: var(--display);
+  font-size: var(--t-lg);
+  font-weight: 500;
+  letter-spacing: -.012em;
+  line-height: 1.3;
+  color: var(--navy-mid);
+  margin-top: .55rem;
+}
 
 .hero__roles {
   display: flex;

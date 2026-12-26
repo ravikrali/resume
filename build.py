@@ -142,7 +142,8 @@ def footer(base: str, profile: dict) -> str:
 # --------------------------------------------------------------------------
 
 def hero(profile: dict) -> str:
-    first, *rest = profile["name"].split(" ")
+    # Wordmark uses the short name; the full name sits under it as a subtitle.
+    first, *rest = profile["shortName"].split(" ")
     surname = " ".join(rest)
 
     roles = "".join(f"<span>{e(r)}</span>" for r in profile["titles"])
@@ -160,6 +161,7 @@ def hero(profile: dict) -> str:
       <div class="stagger">
         <p class="eyebrow">Enterprise Architecture &middot; AI &middot; Data Management</p>
         <h1 class="display hero__name">{e(first)} <span class="surname">{e(surname)}</span></h1>
+        <p class="hero__fullname">{e(profile['name'])}</p>
         <div class="hero__roles">{roles}</div>
         <p class="hero__tagline">{e(profile['tagline'])}</p>
         <div class="hero__actions">
